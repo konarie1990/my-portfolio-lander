@@ -11,6 +11,30 @@
 
 		<div class="flex flex-col gap-6">
 			<a
+				href="/projects/epic-dice-roller"
+				class="nes-container is-dark group block bg-[#16161e] p-6 text-[#c0caf5] no-underline transition-colors hover:border-[#7aa2f7]"
+			>
+				<div class="mb-3 flex flex-wrap items-center justify-between gap-2">
+					<h2 class="text-sm text-[#7aa2f7] transition-colors group-hover:text-[#bb9af7] md:text-base">
+						Epic Dice Roller: Beastforge 3D Arena
+					</h2>
+					<span class="border-2 border-[#e0af68] bg-[#1a1b26] px-2 py-1 text-[10px] text-[#e0af68]">
+						INTERACTIVE 3D APP
+					</span>
+				</div>
+
+				<p class="mb-4 text-xs leading-relaxed text-[#c0caf5]">
+					Anime-inspired 3D physics 2D6 dice arena featuring five beast warrior throw cutscenes,
+					bespoke Web Audio synth soundtracks, real-time Three.js + Cannon-es collisions, plus
+					in-depth articles on dice engineering, history, and probability math.
+				</p>
+
+				<span class="nes-btn is-primary tokyo-card-btn inline-block text-xs">
+					Launch Dice Arena &rarr;
+				</span>
+			</a>
+
+			<a
 				href="/projects/lighthouse-case-study"
 				class="nes-container is-dark group block bg-[#16161e] p-6 text-[#c0caf5] no-underline transition-colors hover:border-[#7aa2f7]"
 			>
